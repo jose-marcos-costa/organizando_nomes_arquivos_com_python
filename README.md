@@ -1,4 +1,4 @@
-# 🐍 Automatização da Criação e Renomeação dos Desafios – Python 3 Mundo 2
+# 🐍 Automatização da Renomeação dos Desafios – Python 3 Mundo 1
 
 Este script em **Python** foi desenvolvido para **automatizar o processo de criação e renomeação dos arquivos de desafios** do curso **Python 3 – Mundo 1 (Curso em Vídeo, Gustavo Guanabara)**.
 

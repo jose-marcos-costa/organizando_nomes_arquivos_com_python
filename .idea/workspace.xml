@@ -5,50 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="400b851d-06a2-4a23-9598-012629d5f244" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio001-Deixando_Tudo_Pronto.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio002-Respondendo_ao_Usuário.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio003-Somando_dois_números.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio004-Dissecando_uma_Variável.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio004-Dissecando_uma_Variávelformat.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio005-Antecessor_e_Sucessor.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio006-Dobro_Triplo_e_Raiz_Quadrada.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio007-Média_Aritmética.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio008-Conversor_de_Medidas.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio008-Conversor_de_Medidasb.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio009-Tabuada.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio009-Tabuadab.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio010-Conversor_de_Moedas.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio011-Pintando_Parede.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio012-Calculando_Descontos.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio013-Reajuste_Salarial.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio013-Reajuste_Salarialextra.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio014-Conversor_de_Temperaturas.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio015-Aluguel_de_Carros.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio016-Quebrando_um_Número.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio017-Catetos_e_Hipotenusa.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio018-Seno_Cosseno_e_Tangente.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio019-Sorteando_um_Item_na_Lista.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio020-Sorteando_uma_Ordem_na_Lista.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio020-Sorteando_uma_Ordem_na_Listab.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio021-Tocando_um_Mp3.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio021-Tocando_um_Mp3b.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio022-Analisador_de_Textos.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio023-Separando_Dígitos_de_um_Número.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio024-Verificando_o_nome_da_Cidade.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio025-Procurando_uma_String_dentro_de_outra.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio026-Primeira_e_Última_Ocorrência_de_uma_String.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio027-Primeiro_e_Último_Nome_de_uma_Pessoa.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio028-Jogo_da_Adivinhação_v1.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio029-Radar_Eletrônico.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio030-Par_ou_Ímpar.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio031-Custo_da_Viagem.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio032-Ano_Bissexto.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio033-Maior_e_Menor_valores.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio034-Aumentos_Múltiplos.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio035-Analisando_Triângulo_v1.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/desafios_python_mundo1.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/organizador.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -111,7 +68,7 @@
       <workItem from="1759779952970" duration="1081000" />
       <workItem from="1759781896525" duration="8674000" />
       <workItem from="1759835978057" duration="2231000" />
-      <workItem from="1759864323821" duration="756000" />
+      <workItem from="1759864323821" duration="1329000" />
     </task>
     <servers />
   </component>
