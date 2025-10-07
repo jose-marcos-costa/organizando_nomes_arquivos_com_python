@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="400b851d-06a2-4a23-9598-012629d5f244" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio001-Deixando_Tudo_Pronto.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio002-Respondendo_ao_Usuário.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio003-Somando_dois_números.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio004-Dissecando_uma_Variável.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio004-Dissecando_uma_Variávelformat.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio005-Antecessor_e_Sucessor.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio006-Dobro_Triplo_e_Raiz_Quadrada.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio007-Média_Aritmética.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio008-Conversor_de_Medidas.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio008-Conversor_de_Medidasb.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio009-Tabuada.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio009-Tabuadab.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio010-Conversor_de_Moedas.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio011-Pintando_Parede.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio012-Calculando_Descontos.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio013-Reajuste_Salarial.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio013-Reajuste_Salarialextra.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio014-Conversor_de_Temperaturas.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio015-Aluguel_de_Carros.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio016-Quebrando_um_Número.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio017-Catetos_e_Hipotenusa.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio018-Seno_Cosseno_e_Tangente.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio019-Sorteando_um_Item_na_Lista.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio020-Sorteando_uma_Ordem_na_Lista.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio020-Sorteando_uma_Ordem_na_Listab.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio021-Tocando_um_Mp3.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio021-Tocando_um_Mp3b.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio022-Analisador_de_Textos.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio023-Separando_Dígitos_de_um_Número.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio024-Verificando_o_nome_da_Cidade.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio025-Procurando_uma_String_dentro_de_outra.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio026-Primeira_e_Última_Ocorrência_de_uma_String.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio027-Primeiro_e_Último_Nome_de_uma_Pessoa.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio028-Jogo_da_Adivinhação_v1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio029-Radar_Eletrônico.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio030-Par_ou_Ímpar.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio031-Custo_da_Viagem.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio032-Ano_Bissexto.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio033-Maior_e_Menor_valores.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio034-Aumentos_Múltiplos.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios/desafio035-Analisando_Triângulo_v1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/desafios_python_mundo1.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/organizador.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="33hr3RlHNwb3Si18NQhAh1e6QWR" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.organizador.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\zeze_\Dropbox\Zé\001 - Wyden - Ciência de Dados\Período 01\01 - Paradigmas de Linguagens de Programação e Python\Curso em Vídeo - Python Mundo 1\organizando_nomes_arquivos\scripts" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9c94529fcfe0-JavaScript-PY-252.26199.168" />
+        <option value="bundled-python-sdk-b3d66beaba9a-c6efb3732140-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26199.168" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="400b851d-06a2-4a23-9598-012629d5f244" name="Changes" comment="" />
+      <created>1759779949962</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759779949962</updated>
+      <workItem from="1759779952970" duration="1081000" />
+      <workItem from="1759781896525" duration="8674000" />
+      <workItem from="1759835978057" duration="2231000" />
+      <workItem from="1759864323821" duration="756000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/organizando_nomes_arquivos$organizador.coverage" NAME="organizador Coverage Results" MODIFIED="1759790325761" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
+  </component>
+</project>
